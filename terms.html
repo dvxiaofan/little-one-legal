@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户协议 · 成长日记</title>
+  <style>
+    :root {
+      --primary: #2563EB;
+      --primary-bg: #EFF6FF;
+      --text: #111827;
+      --text-muted: #6B7280;
+      --text-faint: #9CA3AF;
+      --border: #E5E7EB;
+      --border-light: #F3F4F6;
+      --bg: #FFFFFF;
+      --bg-page: #F6F6F6;
+      --warning-bg: #FFFBEB;
+      --warning-border: #FDE68A;
+      --warning-text: #92400E;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg-page);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 16px; }
+    header {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 20px 20px 16px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border-light);
+    }
+    h1 { font-size: 22px; margin: 0 0 8px; color: var(--text); font-weight: 700; }
+    .meta { font-size: 13px; color: var(--text-muted); margin: 0; }
+    .meta + .meta { margin-top: 4px; }
+    .draft-warning {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .draft-warning strong { display: block; margin-bottom: 4px; }
+    article {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid var(--border-light);
+    }
+    article p { margin: 0 0 12px; }
+    h2 {
+      font-size: 18px;
+      margin: 24px 0 12px;
+      color: var(--text);
+      font-weight: 600;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    h2:first-of-type { margin-top: 0; }
+    h3 { font-size: 16px; margin: 20px 0 10px; color: var(--text); font-weight: 600; }
+    ul, ol { padding-left: 22px; margin: 0 0 12px; }
+    li { margin-bottom: 4px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 16px; font-size: 14px; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--primary-bg); color: var(--primary); font-weight: 600; }
+    code {
+      background: var(--border-light); padding: 1px 6px; border-radius: 4px;
+      font-size: 13px; color: var(--primary);
+      font-family: "SF Mono", Menlo, Consolas, monospace;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .placeholder {
+      background: var(--warning-bg); color: var(--warning-text);
+      border-radius: 4px; padding: 0 4px;
+      font-family: "SF Mono", Menlo, monospace; font-size: 0.9em;
+    }
+    footer {
+      text-align: center; color: var(--text-faint);
+      font-size: 13px; padding: 24px 16px; line-height: 1.6;
+    }
+    .signature {
+      margin-top: 32px; padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+      color: var(--text-muted); font-size: 14px;
+    }
+    .signature p { margin: 4px 0; }
+    .nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .nav-link {
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 999px; padding: 6px 14px; font-size: 13px; color: var(--text-muted);
+    }
+    .nav-link.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="nav">
+      <a class="nav-link" href="./index.html">← 返回</a>
+      <a class="nav-link" href="./privacy.html">隐私协议</a>
+      <span class="nav-link active">用户协议</span>
+    </div>
+
+    <div class="draft-warning">
+      <strong>⚠️ 此为初稿，未经法律审核</strong>
+      上线前必须由法律顾问审阅修订，并完成占位符替换。
+    </div>
+
+    <header>
+      <h1>成长日记 · 用户协议</h1>
+      <p class="meta">生效日期：<span class="placeholder">2026-05-31</span></p>
+      <p class="meta">最近更新：<span class="placeholder">2026-05-31</span></p>
+    </header>
+
+    <article>
+      <p>欢迎使用「成长日记」微信小程序（appid: <code>wx56fd652ae18cf62b</code>，以下简称"本服务"）。本《用户协议》（以下简称"本协议"）是您与 <span class="placeholder">张艳坤</span>（以下简称"我们"）之间就使用本服务所达成的协议。</p>
+
+      <p>请您在使用本服务前<strong>仔细阅读并充分理解</strong>本协议各项条款。<strong>一旦您点击"创建家庭"或"加入家庭"按钮，即视为您已阅读并同意本协议的全部内容。</strong>如您不同意本协议，请勿使用本服务。</p>
+
+      <h2>一、服务概述</h2>
+
+      <h3>1.1 服务内容</h3>
+      <p>本服务是一款帮助家庭成员共同记录儿童成长瞬间的微信小程序，提供以下核心功能：</p>
+      <ul>
+        <li>创建/加入家庭，邀请家人共同参与</li>
+        <li>录入孩子档案（姓名、生日、性别、头像）</li>
+        <li>撰写日记（文字、照片、视频、录音）</li>
+        <li>时间轴、相册、日历、搜索多维度查看</li>
+        <li>标签分类管理</li>
+        <li>数据导出</li>
+      </ul>
+
+      <h3>1.2 服务定位</h3>
+      <p>本服务为<strong>家庭内部使用</strong>的私人记录工具，<strong>不具备公开发布、社交传播、商业交易</strong>等功能。</p>
+
+      <h3>1.3 服务费用</h3>
+      <p>v1 版本所有功能<strong>免费</strong>使用。如未来推出付费功能，将通过版本更新公告告知，付费功能不影响您已使用免费功能的权利。</p>
+
+      <h2>二、账户与家庭</h2>
+
+      <h3>2.1 账户标识</h3>
+      <p>本服务<strong>不需要单独注册账户</strong>，您使用微信打开本小程序即可使用。微信平台提供的 <code>openid</code> 作为您在本服务中的唯一标识。</p>
+
+      <h3>2.2 家庭关系</h3>
+      <ul>
+        <li>您可以<strong>创建家庭</strong>（自动成为创建者）并获得 6 位数字邀请码</li>
+        <li>您也可以使用他人提供的邀请码<strong>加入家庭</strong></li>
+        <li>同一家庭内所有成员（爸爸/妈妈/孩子角色）可看到家庭内的全部数据</li>
+        <li>v1 版本：每个微信账号同时仅能归属于一个家庭</li>
+      </ul>
+
+      <h3>2.3 角色权限</h3>
+      <table>
+        <thead><tr><th>角色</th><th>创建家庭</th><th>加入家庭</th><th>撰写/查看日记</th></tr></thead>
+        <tbody>
+          <tr><td>爸爸</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>妈妈</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>孩子</td><td>❌</td><td>✅</td><td>✅</td></tr>
+        </tbody>
+      </table>
+
+      <h3>2.4 家庭邀请码的保管</h3>
+      <p><strong>您应妥善保管家庭邀请码</strong>，仅向您信任的家庭成员透露。<strong>因您本人或您的家庭成员主动泄露邀请码导致的家庭数据被他人查看，您应自行承担相应后果</strong>，我们不负赔偿责任。</p>
+      <p>如您怀疑邀请码已被泄露，请通过 <span class="placeholder">devxiaofan@163.com</span> 联系我们申请重新生成邀请码。</p>
+
+      <h2>三、用户行为规范</h2>
+
+      <h3>3.1 您承诺</h3>
+      <p>在使用本服务时，您承诺<strong>不会</strong>：</p>
+      <ol>
+        <li><strong>发布违法或不当内容</strong>，包括但不限于：
+          <ul>
+            <li>违反《中华人民共和国宪法》《网络安全法》《个人信息保护法》等法律法规</li>
+            <li>反对宪法所确定的基本原则</li>
+            <li>危害国家统一/主权/领土完整</li>
+            <li>泄露国家秘密/民族团结/宗教歧视</li>
+            <li>散布谣言/扰乱社会秩序</li>
+            <li>色情、淫秽、赌博、暴力、凶杀、恐怖或教唆犯罪</li>
+            <li>侮辱诽谤他人、侵害他人合法权益</li>
+            <li>含有任何违反法律法规和公序良俗的其他内容</li>
+          </ul>
+        </li>
+        <li><strong>录入他人信息</strong>：除您本人及您家庭内的儿童外，<strong>不得</strong>录入第三方（如亲戚朋友、邻居）的姓名、肖像、住址等个人信息，除非您已获得其本人/监护人同意。</li>
+        <li><strong>冒用他人身份</strong>：不得使用他人微信账号或冒用他人身份注册创建家庭。</li>
+        <li><strong>滥用/干扰服务</strong>：不得对本服务进行反向工程、爬取数据、批量注册账户、对服务进行 DDoS 攻击等。</li>
+      </ol>
+
+      <h3>3.2 内容审核</h3>
+      <p>为保障内容合规，本服务接入<strong>微信内容安全审核</strong>：</p>
+      <ul>
+        <li>您撰写的日记正文在保存时会自动送审</li>
+        <li>审核未通过的内容会被<strong>拒绝保存</strong>，您需要修改后重试</li>
+        <li>您理解并接受：审核基于关键词与机器算法，可能存在误判</li>
+        <li>如对审核结果有异议，请通过 <span class="placeholder">devxiaofan@163.com</span> 联系我们</li>
+      </ul>
+
+      <h2>四、内容权属</h2>
+
+      <h3>4.1 您对您录入内容的权利</h3>
+      <p>您在本服务录入的全部内容（文字、照片、视频、录音、孩子档案等）的<strong>版权与所有权归您及您的家庭成员</strong>。我们仅在为您提供服务所必需的范围内对这些内容进行处理（如存储、展示、检索、审核），<strong>不主张对您内容的任何商业使用权</strong>。</p>
+
+      <h3>4.2 授权范围</h3>
+      <p>为使您能正常使用本服务，您授权我们：</p>
+      <ul>
+        <li>将您的内容存储在微信云开发平台</li>
+        <li>在您的家庭成员请求查看时，将相应内容传输至其设备</li>
+        <li>在您发起搜索时，对您家庭内的日记内容进行全文检索</li>
+        <li>在您保存日记时，将日记正文发送至微信内容安全接口审核</li>
+      </ul>
+      <p><strong>该授权不包含</strong>：将您的内容用于广告、商业宣传、对外公开发布或售卖给第三方。</p>
+
+      <h3>4.3 我们的知识产权</h3>
+      <p>本服务的小程序代码、UI 设计、产品名称、Logo、文案等均归 <span class="placeholder">张艳坤</span> 所有，受《著作权法》《商标法》等法律保护。未经书面授权，<strong>不得</strong>复制、修改、反编译、出租、出借或以其他方式商业利用。</p>
+
+      <h2>五、服务变更与终止</h2>
+
+      <h3>5.1 服务变更</h3>
+      <p>我们保留<strong>随时变更、暂停或终止</strong>本服务部分或全部功能的权利。重大变更将提前通知您。</p>
+
+      <h3>5.2 服务终止情形</h3>
+      <p>发生以下情形时，我们可暂停或终止向您提供服务：</p>
+      <ul>
+        <li>您严重违反本协议第三条用户行为规范</li>
+        <li>您主动注销账户（通过 <span class="placeholder">devxiaofan@163.com</span> 申请）</li>
+        <li>法律法规变更导致本服务无法继续运营</li>
+        <li>微信平台政策变更导致本服务无法继续运营</li>
+        <li>不可抗力（自然灾害、战争、政府行为等）</li>
+      </ul>
+
+      <h3>5.3 终止后果</h3>
+      <ul>
+        <li><strong>主动注销/数据导出</strong>：我们将协助您导出全部数据，并在 7 个工作日内彻底删除您的所有信息</li>
+        <li><strong>因违规被终止</strong>：您的全部内容将被删除，且我们有权拒绝您再次使用本服务</li>
+      </ul>
+
+      <h2>六、免责声明</h2>
+
+      <h3>6.1 服务可用性</h3>
+      <p>我们将尽合理努力保障本服务的稳定运行，但<strong>不保证</strong>：</p>
+      <ul>
+        <li>服务不会中断（如微信平台故障、腾讯云故障、网络异常等）</li>
+        <li>服务无任何瑕疵或漏洞</li>
+        <li>您的数据永远不会丢失（请定期使用"数据导出"功能自行备份）</li>
+      </ul>
+      <p>在以下情形下我们<strong>不承担</strong>责任：</p>
+      <ul>
+        <li>因微信平台、腾讯云等基础设施故障导致的数据丢失或服务不可用</li>
+        <li>因您本人或您家庭成员的操作失误（如误删日记）导致的数据丢失</li>
+        <li>因您主动泄露家庭邀请码导致的数据被他人查看</li>
+        <li>因不可抗力导致的服务中断</li>
+      </ul>
+
+      <h3>6.2 用户内容的法律责任</h3>
+      <p>您是您所录入内容的<strong>唯一责任人</strong>：</p>
+      <ul>
+        <li>您应对您录入内容的合法性、真实性、准确性负全部责任</li>
+        <li>如您录入的内容侵犯第三方权利，由您承担全部法律责任，与我们无关</li>
+        <li>如您的违规行为致使我们承担行政处罚/民事赔偿，<strong>您应向我们全额赔偿</strong></li>
+      </ul>
+
+      <h3>6.3 责任限额</h3>
+      <p>在法律允许的最大范围内，我们对您因使用本服务产生的损失承担的<strong>累计赔偿责任</strong>，不超过您在过去 12 个月内为本服务支付的费用（v1 全免费场景下为 0）。</p>
+
+      <h2>七、未成年人保护</h2>
+      <p>本服务面向<strong>18 周岁以上</strong>的家长用户。如果您未满 18 周岁，请在监护人陪同下阅读本协议并征得监护人同意后再使用。</p>
+      <p>您所录入的孩子信息应在您作为<strong>监护人合法授权的范围</strong>内。您承诺不会录入其他不归您监护的儿童的个人信息。详细的未成年人保护条款请见 <a href="./privacy.html">《隐私协议》</a> 第五条。</p>
+
+      <h2>八、违约处理</h2>
+
+      <h3>8.1 违约行为</h3>
+      <ul>
+        <li>违反本协议第三条用户行为规范</li>
+        <li>提供虚假信息加入家庭</li>
+        <li>利用本服务实施违法/侵权行为</li>
+        <li>干扰、破坏本服务正常运行</li>
+      </ul>
+
+      <h3>8.2 违约处理措施</h3>
+      <p>视违约情节，我们可采取以下一项或多项措施：</p>
+      <ul>
+        <li>删除违规内容</li>
+        <li>暂停账户使用</li>
+        <li>永久终止账户</li>
+        <li>报告至有关行政或司法机关</li>
+        <li>追究法律责任</li>
+      </ul>
+
+      <h2>九、协议变更</h2>
+      <p>我们可能根据法律法规变化、产品功能调整等原因对本协议进行修改。修改后的协议将通过以下方式通知您：</p>
+      <ul>
+        <li>在小程序"我的"页顶部展示更新通知</li>
+        <li>通过小程序内弹窗在您下次使用时提示</li>
+      </ul>
+      <p>继续使用本服务即视为您接受变更后的协议。</p>
+
+      <h2>十、法律适用与争议解决</h2>
+      <p>本协议受<strong>中华人民共和国法律</strong>管辖（不包括冲突法）。</p>
+      <p>因本协议引起的或与本协议有关的争议，双方应通过友好协商解决。协商不成的，任何一方均可向 <span class="placeholder">湖北省武汉市东湖高新区</span> 人民法院提起诉讼。</p>
+
+      <h2>十一、其他</h2>
+
+      <h3>11.1 条款独立性</h3>
+      <p>本协议任一条款被认定无效或不可执行的，不影响其他条款的效力。</p>
+
+      <h3>11.2 完整协议</h3>
+      <p>本协议与 <a href="./privacy.html">《隐私协议》</a> 共同构成您与我们之间就本服务达成的完整协议。</p>
+
+      <h3>11.3 联系我们</h3>
+      <ul>
+        <li>邮箱：<span class="placeholder">devxiaofan@163.com</span></li>
+        <li>响应时限：收到您的请求后 <strong>7 个工作日</strong>内回复</li>
+      </ul>
+
+      <div class="signature">
+        <p><span class="placeholder">张艳坤</span></p>
+        <p><span class="placeholder">devxiaofan@163.com</span></p>
+        <p><span class="placeholder">2026-05-31</span></p>
+      </div>
+    </article>
+
+    <footer>
+      成长日记 · little-one<br>
+      <a href="./privacy.html">查看隐私协议</a>
+    </footer>
+  </div>
+</body>
+</html>

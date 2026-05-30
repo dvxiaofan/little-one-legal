@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>成长日记 · 协议中心</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: #F6F6F6;
+      color: #111827;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+    .hero {
+      background: #fff;
+      border-radius: 16px;
+      padding: 32px 24px;
+      margin-bottom: 24px;
+      text-align: center;
+      border: 1px solid #F3F4F6;
+    }
+    .hero-emoji {
+      font-size: 56px;
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      color: #111827;
+    }
+    .hero-subtitle {
+      font-size: 14px;
+      color: #6B7280;
+      margin: 0;
+    }
+    .draft-warning {
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      color: #92400E;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+    .draft-warning strong { display: block; margin-bottom: 4px; }
+    .doc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .doc-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid #F3F4F6;
+      text-decoration: none;
+      color: #111827;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: transform 0.1s, box-shadow 0.1s;
+    }
+    .doc-card:active {
+      transform: scale(0.99);
+      background: #F9FAFB;
+    }
+    .doc-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #EFF6FF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+    .doc-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .doc-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0 0 4px;
+    }
+    .doc-desc {
+      font-size: 13px;
+      color: #6B7280;
+      margin: 0;
+    }
+    .doc-arrow {
+      color: #9CA3AF;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    footer {
+      text-align: center;
+      color: #9CA3AF;
+      font-size: 12px;
+      padding: 32px 16px 16px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="hero">
+      <div class="hero-emoji">👶</div>
+      <h1 class="hero-title">成长日记 · 协议中心</h1>
+      <p class="hero-subtitle">家庭共用的儿童成长记录小程序</p>
+    </div>
+
+    <div class="draft-warning">
+      <strong>⚠️ 协议初稿，未经法律审核</strong>
+      上线前必须由法律顾问审阅修订，并完成占位符替换。
+    </div>
+
+    <div class="doc-list">
+      <a class="doc-card" href="./privacy.html">
+        <div class="doc-icon">🔒</div>
+        <div class="doc-info">
+          <p class="doc-title">隐私协议</p>
+          <p class="doc-desc">我们收集哪些信息、如何使用、如何保护您的隐私</p>
+        </div>
+        <div class="doc-arrow">›</div>
+      </a>
+
+      <a class="doc-card" href="./terms.html">
+        <div class="doc-icon">📋</div>
+        <div class="doc-info">
+          <p class="doc-title">用户协议</p>
+          <p class="doc-desc">服务说明、用户行为规范、双方权利义务</p>
+        </div>
+        <div class="doc-arrow">›</div>
+      </a>
+    </div>
+
+    <footer>
+      成长日记 · little-one<br>
+      appid: wx56fd652ae18cf62b
+    </footer>
+  </div>
+</body>
+</html>
